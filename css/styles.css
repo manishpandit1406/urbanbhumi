@@ -200,14 +200,12 @@ h4 {
   color: var(--ink);
 }
 
-.brand-mark {
-  width: 24px;
-  height: 24px;
-  border-radius: 5px;
-  background: var(--accent);
-  display: grid;
-  place-items: center;
-  color: #ffffff;
+.brand-logo {
+  width: 34px;
+  height: 29px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
 }
 
 .nav-links {
