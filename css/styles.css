@@ -193,16 +193,16 @@ h4 {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
-  font-size: 18px;
+  gap: 11px;
+  font-size: 19px;
   font-weight: 700;
   letter-spacing: -0.03em;
   color: var(--ink);
 }
 
 .brand-logo {
-  width: 34px;
-  height: 29px;
+  height: 44px;
+  width: auto;
   object-fit: contain;
   display: block;
   flex-shrink: 0;
@@ -1645,8 +1645,18 @@ input[type='range'] {
   border-bottom: 1px solid var(--border);
 }
 
+.footer-brand .brand {
+  font-size: 22px;
+  gap: 12px;
+}
+
+.footer-brand .brand-logo {
+  height: 62px;
+  width: auto;
+}
+
 .footer-brand p {
-  margin: 10px 0 0;
+  margin: 14px 0 0;
   font-size: 13.5px;
   color: var(--ink-secondary);
   max-width: 280px;
@@ -1725,6 +1735,14 @@ input[type='range'] {
 }
 
 @media (max-width: 768px) {
+  .brand-logo {
+    height: 38px;
+  }
+
+  .footer-brand .brand-logo {
+    height: 54px;
+  }
+
   .nav-links {
     display: none;
     position: fixed;
