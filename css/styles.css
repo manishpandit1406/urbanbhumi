@@ -2,7 +2,7 @@
    UrbanBhumi — Clean, Trusted Minimalist Real Estate Design System
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap');
 
 :root {
   /* Surfaces */
@@ -29,8 +29,9 @@
   --verified: #17663a;
   --verified-bg: #eef7f1;
 
-  /* Type — clean, normal system/Inter sans */
+  /* Type — clean, normal system/Inter sans + geometric brand display */
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-brand: 'Outfit', var(--font-sans);
 
   /* Radii */
   --radius-sm: 6px;
@@ -194,10 +195,12 @@ h4 {
   display: inline-flex;
   align-items: center;
   gap: 11px;
-  font-size: 19px;
+  font-family: var(--font-brand);
+  font-size: 21px;
   font-weight: 700;
-  letter-spacing: -0.03em;
-  color: var(--ink);
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--accent);
 }
 
 .brand-logo {
@@ -1646,7 +1649,7 @@ input[type='range'] {
 }
 
 .footer-brand .brand {
-  font-size: 22px;
+  font-size: 26px;
   gap: 12px;
 }
 
