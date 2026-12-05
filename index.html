@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UrbanBhumi — Verified Homes &amp; Real Estate Advisory</title>
+  <meta name="description" content="Browse RERA-verified apartments, villas, and commercial spaces across Mumbai, Bengaluru, Gurugram, and Pune with transparent pricing." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="home">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="UrbanBhumi Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"></path><path d="M5 10v10h14V10"></path></svg>
+        </span>
+        <span>UrbanBhumi</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="properties.html" class="nav-link">Properties</a>
+        <a href="neighborhoods.html" class="nav-link">Neighborhoods</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="saved-trigger" data-open-saved aria-label="Open saved properties shortlist">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+          <span>Saved</span>
+          <span class="saved-count tabular" data-saved-count>0</span>
+        </button>
+        <a href="contact.html" class="btn btn-primary btn-sm">Schedule Visit</a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="17" x2="21" y2="17"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-trust-line">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+            <span>100% RERA-Verified &amp; Title-Checked Properties</span>
+          </div>
+
+          <h1 class="display-title">Find verified homes in India’s premier neighborhoods.</h1>
+          <p class="lead">
+            Direct owner and developer listings across Mumbai, Bengaluru, Gurugram, and Pune—with verified carpet areas, transparent pricing, and guided site visits.
+          </p>
+
+          <div class="search-panel">
+            <div class="intent-tabs" role="tablist" aria-label="Listing intent">
+              <button type="button" class="intent-tab active" data-hero-intent="buy">Buy</button>
+              <button type="button" class="intent-tab" data-hero-intent="rent">Rent</button>
+              <button type="button" class="intent-tab" data-hero-intent="commercial">Commercial</button>
+            </div>
+            <form class="search-fields" id="hero-search-form">
+              <div class="field-group">
+                <label for="hero-city" class="field-label">City</label>
+                <select id="hero-city" class="select">
+                  <option value="">All Cities</option>
+                  <option value="Mumbai">Mumbai</option>
+                  <option value="Bengaluru">Bengaluru</option>
+                  <option value="Gurugram">Gurugram</option>
+                  <option value="Pune">Pune</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="hero-type" class="field-label">Property Type</label>
+                <select id="hero-type" class="select">
+                  <option value="">All Property Types</option>
+                  <option value="Apartment">Apartment</option>
+                  <option value="Villa">Villa / Bungalow</option>
+                  <option value="Penthouse">Penthouse</option>
+                  <option value="Studio">Studio</option>
+                  <option value="Commercial">Commercial</option>
+                </select>
+              </div>
+              <div class="field-group" style="justify-content:flex-end;">
+                <span class="field-label" aria-hidden="true">&nbsp;</span>
+                <button type="submit" class="btn btn-primary" style="height:40px;">Search</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <a href="property.html?id=courtyard-residence-bandra" class="hero-image-frame" style="display:block;">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80" alt="4 BHK Independent Villa in Pali Hill, Bandra West, Mumbai" />
+          </a>
+          <div class="hero-caption">
+            <span>4 BHK Independent Villa · Bandra West, Mumbai</span>
+            <span class="tabular" style="font-weight:600; color:var(--ink);">₹ 14.50 Cr</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Credentials Strip -->
+    <section class="metrics-strip" aria-label="UrbanBhumi Trust Credentials">
+      <div class="container metrics-grid">
+        <div class="metric-item">
+          <div class="metric-value tabular">140+</div>
+          <div class="metric-label">Title-verified active properties</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value tabular">₹ 1,850 Cr+</div>
+          <div class="metric-label">Transactions advised since 2021</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">Zero Duplicates</div>
+          <div class="metric-label">Direct owner &amp; mandate listings only</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">End-to-End Legal</div>
+          <div class="metric-label">RERA check, stamp duty &amp; loan support</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <h2 class="section-title">Featured Properties</h2>
+            <p>Ready-to-move residences inspected on site for carpet area accuracy, occupancy certificate, and clear title.</p>
+          </div>
+          <a href="properties.html" class="text-link">
+            View all listings
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+
+        <div class="property-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- Why Buyers Trust UrbanBhumi -->
+    <section class="section section-muted section-bordered">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <h2 class="section-title">Why buyers and families choose UrbanBhumi</h2>
+            <p>Straightforward advisory backed by legal diligence and accurate property data—no spam calls or inflated quotes.</p>
+          </div>
+          <a href="about.html" class="text-link">About our process</a>
+        </div>
+
+        <div class="trust-grid">
+          <div class="trust-card">
+            <div class="trust-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><polyline points="9 15 11 17 15 13"></polyline></svg>
+            </div>
+            <h3>Verified RERA &amp; Title Records</h3>
+            <p>We verify the occupancy certificate, society NOC readiness, and encumbrance status before any property goes live.</p>
+          </div>
+
+          <div class="trust-card">
+            <div class="trust-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path><path d="M9 21V9"></path></svg>
+            </div>
+            <h3>True Carpet Area Clarity</h3>
+            <p>Every listing separates RERA carpet area, balcony decks, and parking bays clearly with recent registered sale benchmarks.</p>
+          </div>
+
+          <div class="trust-card">
+            <div class="trust-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3>Single Dedicated Advisor</h3>
+            <p>Work with one senior advisor from shortlist to registration—no cold calls from multiple agents or surprise brokerage fees.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Neighborhoods Preview -->
+    <section class="section section-bordered">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <h2 class="section-title">Explore Prime Neighborhoods</h2>
+            <p>Compare average price per sq.ft, walkability scores, and metro connectivity before shortlisting homes.</p>
+          </div>
+          <a href="neighborhoods.html" class="text-link">
+            All neighborhoods
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+
+        <div class="neighborhood-grid" id="home-neighborhoods"></div>
+      </div>
+    </section>
+
+    <!-- Client Reviews -->
+    <section class="section section-muted section-bordered">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <h2 class="section-title">Client Feedback</h2>
+            <p>Verified experiences from families and businesses who closed through UrbanBhumi.</p>
+          </div>
+        </div>
+
+        <div class="quote-grid">
+          <article class="quote-card">
+            <p class="quote-text">“Every home UrbanBhumi showed us in Bandra had verified paperwork and accurate carpet measurements. We closed in three weeks without any surprises.”</p>
+            <div class="quote-author">
+              <strong>Ananya &amp; Siddharth Rao</strong>
+              Purchased 3 BHK · Pali Hill, Mumbai
+            </div>
+          </article>
+          <article class="quote-card">
+            <p class="quote-text">“Having the OC, society NOC checklist, and recent registration comps upfront saved us weeks of back-and-forth with our bank.”</p>
+            <div class="quote-author">
+              <strong>Vikramaditya Menon</strong>
+              Purchased 3 BHK · Indiranagar, Bengaluru
+            </div>
+          </article>
+          <article class="quote-card">
+            <p class="quote-text">“We leased our 3,200 sq.ft office floor in Gurugram through UrbanBhumi. Lease terms, fit-out period, and handover were handled professionally.”</p>
+            <div class="quote-author">
+              <strong>Nandini Sethi</strong>
+              Leased Commercial Floor · DLF Phase V
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h2 class="section-title">Need help shortlisting a property?</h2>
+            <p>Share your budget, preferred locality, and timeline. An UrbanBhumi advisor will send a verified shortlist—including off-market options.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="properties.html" class="btn btn-outline">Browse Properties</a>
+            <a href="contact.html" class="btn btn-primary">Book a Consultation</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"></path><path d="M5 10v10h14V10"></path></svg>
+            </span>
+            <span>UrbanBhumi</span>
+          </a>
+          <p>RERA-registered real estate advisory offering verified residential and commercial properties across Mumbai, Bengaluru, NCR, and Pune.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Properties</h4>
+          <ul>
+            <li><a href="properties.html?intent=buy">Homes for Sale</a></li>
+            <li><a href="properties.html?intent=rent">Homes for Rent</a></li>
+            <li><a href="properties.html?intent=commercial">Commercial Spaces</a></li>
+            <li><a href="neighborhoods.html">Neighborhood Guides</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About UrbanBhumi</a></li>
+            <li><a href="about.html#vetting">Verification Process</a></li>
+            <li><a href="contact.html">Schedule a Site Visit</a></li>
+            <li><a href="contact.html#faq">Buyer FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Offices &amp; Desk</h4>
+          <ul>
+            <li><a href="contact.html">Bandra West, Mumbai</a></li>
+            <li><a href="contact.html">Indiranagar, Bengaluru</a></li>
+            <li><a href="contact.html">DLF Phase V, Gurugram</a></li>
+            <li><a href="mailto:advisory@urbanbhumi.in">advisory@urbanbhumi.in</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 UrbanBhumi Realty Advisory Pvt. Ltd. All rights reserved.</span>
+        <span>MahaRERA Reg: A51800021904 · Compliant Real Estate Advisory</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

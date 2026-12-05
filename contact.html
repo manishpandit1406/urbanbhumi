@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — UrbanBhumi</title>
+  <meta name="description" content="Book a site visit, list your property, or reach an UrbanBhumi real estate advisor in Mumbai, Bengaluru, Gurugram, or Pune." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="contact">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="UrbanBhumi Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"></path><path d="M5 10v10h14V10"></path></svg>
+        </span>
+        <span>UrbanBhumi</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="properties.html" class="nav-link">Properties</a>
+        <a href="neighborhoods.html" class="nav-link">Neighborhoods</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="saved-trigger" data-open-saved aria-label="Open saved properties shortlist">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+          <span>Saved</span>
+          <span class="saved-count tabular" data-saved-count>0</span>
+        </button>
+        <a href="contact.html" class="btn btn-primary btn-sm">Schedule Visit</a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="17" x2="21" y2="17"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1 class="display-title">Contact &amp; Site Visits</h1>
+        <p class="lead">Schedule a private property tour, request legal/loan guidance, or inquire about listing your property with UrbanBhumi.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="section-title" style="margin-bottom:18px;">Our Offices</h2>
+
+          <div class="office-list">
+            <div class="office-card">
+              <h3>Mumbai — Bandra West</h3>
+              <p>302, Hill View Chambers, 16th Road, Bandra West, Mumbai 400050</p>
+              <p style="margin-top:6px;" class="tabular">+91 22 4890 3600 · mumbai@urbanbhumi.in</p>
+            </div>
+            <div class="office-card">
+              <h3>Bengaluru — Indiranagar</h3>
+              <p>44, 12th Main Road, HAL 2nd Stage, Indiranagar, Bengaluru 560038</p>
+              <p style="margin-top:6px;" class="tabular">+91 80 4120 3600 · bengaluru@urbanbhumi.in</p>
+            </div>
+            <div class="office-card">
+              <h3>Gurugram — DLF Phase V</h3>
+              <p>Suite 804, Two Horizon Center, Golf Course Road, Gurugram 122002</p>
+              <p style="margin-top:6px;" class="tabular">+91 124 450 3600 · ncr@urbanbhumi.in</p>
+            </div>
+          </div>
+
+          <div style="margin-top:18px; font-size:13.5px; color:var(--ink-muted);">
+            Site visits are conducted Tuesday through Sunday, 10:00 AM – 6:30 PM IST.
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2 style="font-size:20px; margin-bottom:6px;">Request a Callback or Site Visit</h2>
+          <p style="margin:0 0 20px; font-size:14px; color:var(--ink-secondary);">One dedicated advisor will respond within one business day. We never share your details with third parties.</p>
+
+          <form id="contact-form" style="display:flex; flex-direction:column; gap:15px;">
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="contact-name" class="field-label">Full Name</label>
+                <input id="contact-name" type="text" class="input" required placeholder="Aarav Sharma" />
+              </div>
+              <div class="field-group">
+                <label for="contact-phone" class="field-label">Phone Number</label>
+                <input id="contact-phone" type="tel" class="input" required placeholder="+91 98..." />
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="contact-email" class="field-label">Email Address</label>
+                <input id="contact-email" type="email" class="input" required placeholder="you@domain.com" />
+              </div>
+              <div class="field-group">
+                <label for="contact-topic" class="field-label">Inquiry Type</label>
+                <select id="contact-topic" class="select">
+                  <option value="Buying Consultation">Buying a Property</option>
+                  <option value="Leasing Inquiry">Renting / Leasing</option>
+                  <option value="Site Visit">Schedule Site Visit</option>
+                  <option value="List a Property">List / Sell My Property</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="contact-city" class="field-label">Preferred City / Locality</label>
+              <input id="contact-city" type="text" class="input" placeholder="e.g., Bandra West, Indiranagar, Koregaon Park" />
+            </div>
+
+            <div class="field-group">
+              <label for="contact-notes" class="field-label">Requirements</label>
+              <textarea id="contact-notes" class="textarea" placeholder="Preferred BHK, budget range, possession timeline, or shortlisted properties..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Submit Request</button>
+          </form>
+
+          <div id="contact-success" class="form-success" style="display:none; margin-top:16px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="section section-muted section-bordered" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Do you verify RERA and title records before listing a property?</span>
+              <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+            <div class="faq-answer">
+              Yes. Every property undergoes a title chain review, occupancy certificate check, and carpet-area verification before being listed.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>What are UrbanBhumi’s brokerage / advisory fees?</span>
+              <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+            <div class="faq-answer">
+              Our standard resale buyer fee is 1% of the registered agreement value, disclosed upfront in writing. Residential leasing carries a flat one-month rent fee.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can I schedule visits for multiple shortlisted homes in one day?</span>
+              <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+            <div class="faq-answer">
+              Yes. Bookmark homes using the Save button while browsing, open your Saved drawer, and request a combined tour for all shortlisted options.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Do you also assist with home loans and property registration?</span>
+              <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+            <div class="faq-answer">
+              Yes. Our closing desk coordinates legal vetting, stamp duty calculation, bank sanction letters, and Sub-Registrar appointment scheduling.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"></path><path d="M5 10v10h14V10"></path></svg>
+            </span>
+            <span>UrbanBhumi</span>
+          </a>
+          <p>RERA-registered real estate advisory offering verified residential and commercial properties across Mumbai, Bengaluru, NCR, and Pune.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Properties</h4>
+          <ul>
+            <li><a href="properties.html?intent=buy">Homes for Sale</a></li>
+            <li><a href="properties.html?intent=rent">Homes for Rent</a></li>
+            <li><a href="properties.html?intent=commercial">Commercial Spaces</a></li>
+            <li><a href="neighborhoods.html">Neighborhood Guides</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About UrbanBhumi</a></li>
+            <li><a href="about.html#vetting">Verification Process</a></li>
+            <li><a href="contact.html">Schedule a Site Visit</a></li>
+            <li><a href="contact.html#faq">Buyer FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Offices &amp; Desk</h4>
+          <ul>
+            <li><a href="contact.html">Bandra West, Mumbai</a></li>
+            <li><a href="contact.html">Indiranagar, Bengaluru</a></li>
+            <li><a href="contact.html">DLF Phase V, Gurugram</a></li>
+            <li><a href="mailto:advisory@urbanbhumi.in">advisory@urbanbhumi.in</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 UrbanBhumi Realty Advisory Pvt. Ltd. All rights reserved.</span>
+        <span>MahaRERA Reg: A51800021904 · Compliant Real Estate Advisory</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

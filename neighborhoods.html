@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neighborhoods — UrbanBhumi</title>
+  <meta name="description" content="Explore residential and commercial micro-markets across Mumbai, Bengaluru, Gurugram, and Pune with walkability and price benchmarks." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="neighborhoods">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="UrbanBhumi Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"></path><path d="M5 10v10h14V10"></path></svg>
+        </span>
+        <span>UrbanBhumi</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="properties.html" class="nav-link">Properties</a>
+        <a href="neighborhoods.html" class="nav-link active">Neighborhoods</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="saved-trigger" data-open-saved aria-label="Open saved properties shortlist">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+          <span>Saved</span>
+          <span class="saved-count tabular" data-saved-count>0</span>
+        </button>
+        <a href="contact.html" class="btn btn-primary btn-sm">Schedule Visit</a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="17" x2="21" y2="17"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1 class="display-title">Neighborhood Guides</h1>
+        <p class="lead">Compare registered price per sq.ft benchmarks, walkability scores, and metro connectivity across top residential pockets.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div style="margin-bottom:24px;">
+          <div class="intent-tabs" role="group" aria-label="Filter neighborhoods by city">
+            <button type="button" class="intent-tab active" data-nb-city="">All Cities</button>
+            <button type="button" class="intent-tab" data-nb-city="Mumbai">Mumbai</button>
+            <button type="button" class="intent-tab" data-nb-city="Bengaluru">Bengaluru</button>
+            <button type="button" class="intent-tab" data-nb-city="Gurugram">Gurugram</button>
+            <button type="button" class="intent-tab" data-nb-city="Pune">Pune</button>
+          </div>
+        </div>
+
+        <div class="neighborhood-grid cols-3" id="neighborhoods-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"></path><path d="M5 10v10h14V10"></path></svg>
+            </span>
+            <span>UrbanBhumi</span>
+          </a>
+          <p>RERA-registered real estate advisory offering verified residential and commercial properties across Mumbai, Bengaluru, NCR, and Pune.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Properties</h4>
+          <ul>
+            <li><a href="properties.html?intent=buy">Homes for Sale</a></li>
+            <li><a href="properties.html?intent=rent">Homes for Rent</a></li>
+            <li><a href="properties.html?intent=commercial">Commercial Spaces</a></li>
+            <li><a href="neighborhoods.html">Neighborhood Guides</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About UrbanBhumi</a></li>
+            <li><a href="about.html#vetting">Verification Process</a></li>
+            <li><a href="contact.html">Schedule a Site Visit</a></li>
+            <li><a href="contact.html#faq">Buyer FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Offices &amp; Desk</h4>
+          <ul>
+            <li><a href="contact.html">Bandra West, Mumbai</a></li>
+            <li><a href="contact.html">Indiranagar, Bengaluru</a></li>
+            <li><a href="contact.html">DLF Phase V, Gurugram</a></li>
+            <li><a href="mailto:advisory@urbanbhumi.in">advisory@urbanbhumi.in</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 UrbanBhumi Realty Advisory Pvt. Ltd. All rights reserved.</span>
+        <span>MahaRERA Reg: A51800021904 · Compliant Real Estate Advisory</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
